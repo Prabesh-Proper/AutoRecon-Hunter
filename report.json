@@ -1,0 +1,28 @@
+{
+  "target": "https://example.com/",
+  "timestamp_utc": "2026-02-10T16:10:45Z",
+  "findings": [
+    {
+      "title": "Technology disclosure via headers",
+      "severity": "low",
+      "evidence": "Server: 'cloudflare', X-Powered-By: ''",
+      "url": "https://example.com/",
+      "recommendation": "Consider minimizing server fingerprinting headers (where appropriate).",
+      "category": "misconfiguration"
+    },
+    {
+      "title": "Missing recommended security headers",
+      "severity": "medium",
+      "evidence": "Missing: content-security-policy, strict-transport-security, x-content-type-options, referrer-policy",
+      "url": "https://example.com/",
+      "recommendation": "Add appropriate security headers (CSP, HSTS on HTTPS, X-Content-Type-Options, Referrer-Policy).",
+      "category": "misconfiguration"
+    }
+  ],
+  "meta": {
+    "http_status": "200",
+    "final_url": "https://example.com/",
+    "content_type": "text/html"
+  },
+  "risk_score": 3.5
+}
